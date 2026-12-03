@@ -1,16 +1,39 @@
-# React + Vite
+🎵 Kodigo Music
+Aplicación web desarrollada con ReactJS y Vite.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Descripción
+Kodigo Music es una Single Page Application (SPA) que permite explorar canciones mediante una API de música y administrar una biblioteca musical.
 
-Currently, two official plugins are available:
+Tecnologías utilizadas
+ReactJS
+Vite
+JavaScript
+CSS3
+React Router DOM
+iTunes Search API
+LocalStorage
+Funcionalidades
+Consultar canciones desde una API REST.
+Buscar canciones por nombre o artista.
+Mostrar imágenes de álbumes.
+Navegar entre Inicio y Mi Biblioteca.
+Agregar canciones mediante un formulario.
+Validar campos obligatorios.
+Eliminar canciones de la biblioteca.
+Guardar canciones utilizando LocalStorage.
+Diseño responsive.
+Instalación
+Clonar el repositorio:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+git clone https://github.com/LuisMGalan/app-music-react.git
 
-## React Compiler
+Instalar dependencias:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npm install
 
-## Expanding the ESLint configuration
+Ejecutar proyecto:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+npm run dev
+
+Autor
+Proyecto académico Kodigo Music.
